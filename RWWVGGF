@@ -1,0 +1,16 @@
+num=int(inprut("введи число"))
+num2=int(inprut("введи число"))
+operator=inprut("введи знак")
+is operator=="+":
+    num+num2
+    print("s")
+elif operator=="+":
+    s=num=num2
+    print("s")
+elif operator=="*"
+    s=num=num2
+    print("s")
+elif operator==":"
+    s=num:num2
+    print("s")
+    
